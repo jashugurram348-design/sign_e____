@@ -1,0 +1,4002 @@
+[
+ {
+  "id": "ISL-0001",
+  "word": "hello",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hello",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0002",
+  "word": "namaste",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_namaste",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0003",
+  "word": "good morning",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_good_morning",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0004",
+  "word": "good afternoon",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_good_afternoon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0005",
+  "word": "good evening",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_good_evening",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0006",
+  "word": "good night",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_good_night",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0007",
+  "word": "goodbye",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_goodbye",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0008",
+  "word": "bye",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bye",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0009",
+  "word": "welcome",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_welcome",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0010",
+  "word": "thank you",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_thank_you",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0011",
+  "word": "please",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_please",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0012",
+  "word": "sorry",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sorry",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0013",
+  "word": "excuse me",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_excuse_me",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0014",
+  "word": "how are you",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_how_are_you",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0015",
+  "word": "fine",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_fine",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0016",
+  "word": "nice to meet you",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_nice_to_meet_you",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0017",
+  "word": "see you later",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_see_you_later",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0018",
+  "word": "see you tomorrow",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_see_you_tomorrow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0019",
+  "word": "take care",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_take_care",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0020",
+  "word": "good luck",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_good_luck",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0021",
+  "word": "congratulations",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_congratulations",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0022",
+  "word": "happy birthday",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_happy_birthday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0023",
+  "word": "happy new year",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_happy_new_year",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0024",
+  "word": "best wishes",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_best_wishes",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0025",
+  "word": "safe journey",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_safe_journey",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0026",
+  "word": "have a nice day",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_have_a_nice_day",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0027",
+  "word": "long time no see",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_long_time_no_see",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0028",
+  "word": "greetings",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_greetings",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0029",
+  "word": "introduce",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_introduce",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0030",
+  "word": "pleasure",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pleasure",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0031",
+  "word": "yes",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_yes",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0032",
+  "word": "no",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_no",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0033",
+  "word": "okay",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_okay",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0034",
+  "word": "you are welcome",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_you_are_welcome",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0035",
+  "word": "pardon",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pardon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0036",
+  "word": "farewell",
+  "category": "Greetings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_farewell",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0037",
+  "word": "mother",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_mother",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0038",
+  "word": "father",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_father",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0039",
+  "word": "parents",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_parents",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0040",
+  "word": "sister",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sister",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0041",
+  "word": "brother",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_brother",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0042",
+  "word": "son",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_son",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0043",
+  "word": "daughter",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_daughter",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0044",
+  "word": "baby",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_baby",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0045",
+  "word": "child",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_child",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0046",
+  "word": "children",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_children",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0047",
+  "word": "grandmother",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_grandmother",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0048",
+  "word": "grandfather",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_grandfather",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0049",
+  "word": "aunt",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_aunt",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0050",
+  "word": "uncle",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_uncle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0051",
+  "word": "cousin",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cousin",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0052",
+  "word": "wife",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wife",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0053",
+  "word": "husband",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_husband",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0054",
+  "word": "family",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_family",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0055",
+  "word": "friend",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_friend",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0056",
+  "word": "neighbour",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_neighbour",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0057",
+  "word": "man",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_man",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0058",
+  "word": "woman",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_woman",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0059",
+  "word": "boy",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_boy",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0060",
+  "word": "girl",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_girl",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0061",
+  "word": "person",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_person",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0062",
+  "word": "people",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_people",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0063",
+  "word": "teacher",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_teacher",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0064",
+  "word": "student",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_student",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0065",
+  "word": "doctor",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_doctor",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0066",
+  "word": "nurse",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_nurse",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0067",
+  "word": "police officer",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_police_officer",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0068",
+  "word": "farmer",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_farmer",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0069",
+  "word": "driver",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_driver",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0070",
+  "word": "shopkeeper",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_shopkeeper",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0071",
+  "word": "guest",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_guest",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0072",
+  "word": "adult",
+  "category": "People and family",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_adult",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0073",
+  "word": "happy",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_happy",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0074",
+  "word": "sad",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sad",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0075",
+  "word": "angry",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_angry",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0076",
+  "word": "scared",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_scared",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0077",
+  "word": "excited",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_excited",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0078",
+  "word": "tired",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tired",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0079",
+  "word": "bored",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bored",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0080",
+  "word": "surprised",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_surprised",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0081",
+  "word": "nervous",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_nervous",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0082",
+  "word": "worried",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_worried",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0083",
+  "word": "calm",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_calm",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0084",
+  "word": "relaxed",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_relaxed",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0085",
+  "word": "proud",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_proud",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0086",
+  "word": "shy",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_shy",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0087",
+  "word": "lonely",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lonely",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0088",
+  "word": "grateful",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_grateful",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0089",
+  "word": "hopeful",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hopeful",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0090",
+  "word": "disappointed",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_disappointed",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0091",
+  "word": "frustrated",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_frustrated",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0092",
+  "word": "upset",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_upset",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0093",
+  "word": "stressed",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_stressed",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0094",
+  "word": "sleepy",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sleepy",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0095",
+  "word": "comfortable",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_comfortable",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0096",
+  "word": "uncomfortable",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_uncomfortable",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0097",
+  "word": "embarrassed",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_embarrassed",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0098",
+  "word": "jealous",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_jealous",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0099",
+  "word": "guilty",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_guilty",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0100",
+  "word": "relieved",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_relieved",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0101",
+  "word": "love",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_love",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0102",
+  "word": "hate",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hate",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0103",
+  "word": "like",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_like",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0104",
+  "word": "dislike",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_dislike",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0105",
+  "word": "confused",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_confused",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0106",
+  "word": "brave",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_brave",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0107",
+  "word": "curious",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_curious",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0108",
+  "word": "hurt",
+  "category": "Feelings",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hurt",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0109",
+  "word": "wake up",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wake_up",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0110",
+  "word": "sleep",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sleep",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0111",
+  "word": "bathe",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bathe",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0112",
+  "word": "brush teeth",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_brush_teeth",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0113",
+  "word": "wash",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wash",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0114",
+  "word": "dress",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_dress",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0115",
+  "word": "eat",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_eat",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0116",
+  "word": "drink",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_drink",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0117",
+  "word": "cook",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cook",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0118",
+  "word": "clean",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_clean",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0119",
+  "word": "sweep",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sweep",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0120",
+  "word": "walk",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_walk",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0121",
+  "word": "run",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_run",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0122",
+  "word": "sit",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sit",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0123",
+  "word": "stand",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_stand",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0124",
+  "word": "jump",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_jump",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0125",
+  "word": "go",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_go",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0126",
+  "word": "come",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_come",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0127",
+  "word": "stop",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_stop",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0128",
+  "word": "start",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_start",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0129",
+  "word": "open",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_open",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0130",
+  "word": "close",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_close",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0131",
+  "word": "give",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_give",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0132",
+  "word": "take",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_take",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0133",
+  "word": "buy",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_buy",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0134",
+  "word": "sell",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sell",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0135",
+  "word": "work",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_work",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0136",
+  "word": "play",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_play",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0137",
+  "word": "rest",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_rest",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0138",
+  "word": "help",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_help",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0139",
+  "word": "wait",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wait",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0140",
+  "word": "look",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_look",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0141",
+  "word": "listen",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_listen",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0142",
+  "word": "carry",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_carry",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0143",
+  "word": "push",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_push",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0144",
+  "word": "pull",
+  "category": "Daily actions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pull",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0145",
+  "word": "water",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_water",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0146",
+  "word": "milk",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_milk",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0147",
+  "word": "tea",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tea",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0148",
+  "word": "coffee",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_coffee",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0149",
+  "word": "juice",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_juice",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0150",
+  "word": "rice",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_rice",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0151",
+  "word": "roti",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_roti",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0152",
+  "word": "bread",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bread",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0153",
+  "word": "dal",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_dal",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0154",
+  "word": "curry",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_curry",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0155",
+  "word": "vegetable",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_vegetable",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0156",
+  "word": "fruit",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_fruit",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0157",
+  "word": "apple",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_apple",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0158",
+  "word": "banana",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_banana",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0159",
+  "word": "mango",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_mango",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0160",
+  "word": "orange",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_orange",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0161",
+  "word": "grapes",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_grapes",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0162",
+  "word": "tomato",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tomato",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0163",
+  "word": "potato",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_potato",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0164",
+  "word": "onion",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_onion",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0165",
+  "word": "carrot",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_carrot",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0166",
+  "word": "egg",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_egg",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0167",
+  "word": "fish",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_fish",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0168",
+  "word": "chicken",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_chicken",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0169",
+  "word": "meat",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_meat",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0170",
+  "word": "salt",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_salt",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0171",
+  "word": "sugar",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sugar",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0172",
+  "word": "spice",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_spice",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0173",
+  "word": "oil",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_oil",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0174",
+  "word": "butter",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_butter",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0175",
+  "word": "curd",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_curd",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0176",
+  "word": "sweet",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sweet",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0177",
+  "word": "snack",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_snack",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0178",
+  "word": "biscuit",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_biscuit",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0179",
+  "word": "breakfast",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_breakfast",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0180",
+  "word": "lunch",
+  "category": "Food and drinks",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lunch",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0181",
+  "word": "animal",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_animal",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0182",
+  "word": "dog",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_dog",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0183",
+  "word": "cat",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cat",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0184",
+  "word": "cow",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0185",
+  "word": "buffalo",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_buffalo",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0186",
+  "word": "goat",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_goat",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0187",
+  "word": "sheep",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sheep",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0188",
+  "word": "horse",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_horse",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0189",
+  "word": "donkey",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_donkey",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0190",
+  "word": "camel",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_camel",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0191",
+  "word": "elephant",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_elephant",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0192",
+  "word": "lion",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lion",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0193",
+  "word": "tiger",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tiger",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0194",
+  "word": "bear",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bear",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0195",
+  "word": "monkey",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_monkey",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0196",
+  "word": "deer",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_deer",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0197",
+  "word": "rabbit",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_rabbit",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0198",
+  "word": "mouse",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_mouse",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0199",
+  "word": "squirrel",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_squirrel",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0200",
+  "word": "snake",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_snake",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0201",
+  "word": "frog",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_frog",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0202",
+  "word": "turtle",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_turtle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0203",
+  "word": "crocodile",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_crocodile",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0204",
+  "word": "bird",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bird",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0205",
+  "word": "parrot",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_parrot",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0206",
+  "word": "peacock",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_peacock",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0207",
+  "word": "crow",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_crow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0208",
+  "word": "pigeon",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pigeon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0209",
+  "word": "sparrow",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sparrow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0210",
+  "word": "duck",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_duck",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0211",
+  "word": "hen",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hen",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0212",
+  "word": "owl",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_owl",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0213",
+  "word": "eagle",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_eagle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0214",
+  "word": "butterfly",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_butterfly",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0215",
+  "word": "bee",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bee",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0216",
+  "word": "ant",
+  "category": "Animals",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_ant",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0217",
+  "word": "school",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_school",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0218",
+  "word": "college",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_college",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0219",
+  "word": "classroom",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_classroom",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0220",
+  "word": "class",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_class",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0221",
+  "word": "book",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_book",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0222",
+  "word": "notebook",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_notebook",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0223",
+  "word": "pen",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pen",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0224",
+  "word": "pencil",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pencil",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0225",
+  "word": "eraser",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_eraser",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0226",
+  "word": "ruler",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_ruler",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0227",
+  "word": "paper",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_paper",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0228",
+  "word": "bag",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bag",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0229",
+  "word": "blackboard",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_blackboard",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0230",
+  "word": "desk",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_desk",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0231",
+  "word": "chalk",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_chalk",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0232",
+  "word": "lesson",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lesson",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0233",
+  "word": "homework",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_homework",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0234",
+  "word": "exam",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_exam",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0235",
+  "word": "test",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_test",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0236",
+  "word": "marks",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_marks",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0237",
+  "word": "question",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_question",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0238",
+  "word": "answer",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_answer",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0239",
+  "word": "read",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_read",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0240",
+  "word": "write",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_write",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0241",
+  "word": "study",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_study",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0242",
+  "word": "learn",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_learn",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0243",
+  "word": "teach",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_teach",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0244",
+  "word": "count",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_count",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0245",
+  "word": "draw",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_draw",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0246",
+  "word": "mathematics",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_mathematics",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0247",
+  "word": "science",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_science",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0248",
+  "word": "history",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_history",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0249",
+  "word": "geography",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_geography",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0250",
+  "word": "language",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_language",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0251",
+  "word": "library",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_library",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0252",
+  "word": "principal",
+  "category": "School",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_principal",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0253",
+  "word": "home",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_home",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0254",
+  "word": "house",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_house",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0255",
+  "word": "room",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_room",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0256",
+  "word": "kitchen",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_kitchen",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0257",
+  "word": "bathroom",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bathroom",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0258",
+  "word": "bedroom",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bedroom",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0259",
+  "word": "door",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_door",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0260",
+  "word": "window",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_window",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0261",
+  "word": "wall",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wall",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0262",
+  "word": "floor",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_floor",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0263",
+  "word": "roof",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_roof",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0264",
+  "word": "stairs",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_stairs",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0265",
+  "word": "garden",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_garden",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0266",
+  "word": "bed",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bed",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0267",
+  "word": "chair",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_chair",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0268",
+  "word": "table",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_table",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0269",
+  "word": "cupboard",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cupboard",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0270",
+  "word": "shelf",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_shelf",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0271",
+  "word": "mirror",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_mirror",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0272",
+  "word": "lamp",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lamp",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0273",
+  "word": "fan",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_fan",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0274",
+  "word": "television",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_television",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0275",
+  "word": "refrigerator",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_refrigerator",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0276",
+  "word": "stove",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_stove",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0277",
+  "word": "pot",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pot",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0278",
+  "word": "plate",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_plate",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0279",
+  "word": "cup",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cup",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0280",
+  "word": "glass",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_glass",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0281",
+  "word": "spoon",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_spoon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0282",
+  "word": "knife",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_knife",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0283",
+  "word": "soap",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_soap",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0284",
+  "word": "towel",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_towel",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0285",
+  "word": "blanket",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_blanket",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0286",
+  "word": "pillow",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pillow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0287",
+  "word": "key",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_key",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0288",
+  "word": "lock",
+  "category": "Home",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lock",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0289",
+  "word": "time",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_time",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0290",
+  "word": "second",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_second",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0291",
+  "word": "minute",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_minute",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0292",
+  "word": "hour",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hour",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0293",
+  "word": "day",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_day",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0294",
+  "word": "week",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_week",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0295",
+  "word": "month",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_month",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0296",
+  "word": "year",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_year",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0297",
+  "word": "today",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_today",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0298",
+  "word": "tomorrow",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tomorrow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0299",
+  "word": "yesterday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_yesterday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0300",
+  "word": "now",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_now",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0301",
+  "word": "later",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_later",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0302",
+  "word": "before",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_before",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0303",
+  "word": "after",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_after",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0304",
+  "word": "early",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_early",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0305",
+  "word": "late",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_late",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0306",
+  "word": "morning",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_morning",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0307",
+  "word": "noon",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_noon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0308",
+  "word": "afternoon",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_afternoon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0309",
+  "word": "evening",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_evening",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0310",
+  "word": "night",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_night",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0311",
+  "word": "Monday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_monday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0312",
+  "word": "Tuesday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tuesday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0313",
+  "word": "Wednesday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wednesday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0314",
+  "word": "Thursday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_thursday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0315",
+  "word": "Friday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_friday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0316",
+  "word": "Saturday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_saturday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0317",
+  "word": "Sunday",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sunday",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0318",
+  "word": "weekend",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_weekend",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0319",
+  "word": "January",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_january",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0320",
+  "word": "February",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_february",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0321",
+  "word": "March",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_march",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0322",
+  "word": "April",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_april",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0323",
+  "word": "May",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_may",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0324",
+  "word": "June",
+  "category": "Time",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_june",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0325",
+  "word": "sun",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sun",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0326",
+  "word": "moon",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_moon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0327",
+  "word": "star",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_star",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0328",
+  "word": "sky",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sky",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0329",
+  "word": "cloud",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cloud",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0330",
+  "word": "rain",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_rain",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0331",
+  "word": "wind",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wind",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0332",
+  "word": "storm",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_storm",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0333",
+  "word": "thunder",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_thunder",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0334",
+  "word": "lightning",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lightning",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0335",
+  "word": "rainbow",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_rainbow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0336",
+  "word": "snow",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_snow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0337",
+  "word": "fog",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_fog",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0338",
+  "word": "hot",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hot",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0339",
+  "word": "cold",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cold",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0340",
+  "word": "warm",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_warm",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0341",
+  "word": "summer",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_summer",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0342",
+  "word": "winter",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_winter",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0343",
+  "word": "spring",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_spring",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0344",
+  "word": "monsoon",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_monsoon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0345",
+  "word": "tree",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tree",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0346",
+  "word": "flower",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_flower",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0347",
+  "word": "leaf",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_leaf",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0348",
+  "word": "grass",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_grass",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0349",
+  "word": "plant",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_plant",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0350",
+  "word": "seed",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_seed",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0351",
+  "word": "forest",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_forest",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0352",
+  "word": "mountain",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_mountain",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0353",
+  "word": "hill",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hill",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0354",
+  "word": "river",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_river",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0355",
+  "word": "lake",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lake",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0356",
+  "word": "sea",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sea",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0357",
+  "word": "island",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_island",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0358",
+  "word": "desert",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_desert",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0359",
+  "word": "stone",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_stone",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0360",
+  "word": "sand",
+  "category": "Nature and weather",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sand",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0361",
+  "word": "travel",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_travel",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0362",
+  "word": "bus",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bus",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0363",
+  "word": "train",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_train",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0364",
+  "word": "aeroplane",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_aeroplane",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0365",
+  "word": "car",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_car",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0366",
+  "word": "taxi",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_taxi",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0367",
+  "word": "auto rickshaw",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_auto_rickshaw",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0368",
+  "word": "bicycle",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bicycle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0369",
+  "word": "motorcycle",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_motorcycle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0370",
+  "word": "boat",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_boat",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0371",
+  "word": "ship",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_ship",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0372",
+  "word": "metro",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_metro",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0373",
+  "word": "ticket",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_ticket",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0374",
+  "word": "station",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_station",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0375",
+  "word": "airport",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_airport",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0376",
+  "word": "bus stop",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bus_stop",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0377",
+  "word": "road",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_road",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0378",
+  "word": "bridge",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bridge",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0379",
+  "word": "traffic",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_traffic",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0380",
+  "word": "signal",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_signal",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0381",
+  "word": "map",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_map",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0382",
+  "word": "luggage",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_luggage",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0383",
+  "word": "passport",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_passport",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0384",
+  "word": "hotel",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hotel",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0385",
+  "word": "journey",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_journey",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0386",
+  "word": "arrive",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_arrive",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0387",
+  "word": "depart",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_depart",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0388",
+  "word": "left",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_left",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0389",
+  "word": "right",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_right",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0390",
+  "word": "straight",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_straight",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0391",
+  "word": "near",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_near",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0392",
+  "word": "far",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_far",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0393",
+  "word": "city",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_city",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0394",
+  "word": "village",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_village",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0395",
+  "word": "country",
+  "category": "Travel",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_country",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0396",
+  "word": "colour",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_colour",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0397",
+  "word": "red",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_red",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0398",
+  "word": "blue",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_blue",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0399",
+  "word": "green",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_green",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0400",
+  "word": "yellow",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_yellow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0401",
+  "word": "black",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_black",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0402",
+  "word": "white",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_white",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0403",
+  "word": "pink",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_pink",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0404",
+  "word": "purple",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_purple",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0405",
+  "word": "brown",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_brown",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0406",
+  "word": "grey",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_grey",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0407",
+  "word": "gold",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_gold",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0408",
+  "word": "silver",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_silver",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0409",
+  "word": "maroon",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_maroon",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0410",
+  "word": "violet",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_violet",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0411",
+  "word": "indigo",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_indigo",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0412",
+  "word": "turquoise",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_turquoise",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0413",
+  "word": "cream",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cream",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0414",
+  "word": "beige",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_beige",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0415",
+  "word": "dark",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_dark",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0416",
+  "word": "light",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_light",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0417",
+  "word": "shape",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_shape",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0418",
+  "word": "circle",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_circle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0419",
+  "word": "square",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_square",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0420",
+  "word": "triangle",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_triangle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0421",
+  "word": "rectangle",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_rectangle",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0422",
+  "word": "oval",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_oval",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0423",
+  "word": "diamond",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_diamond",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0424",
+  "word": "line",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_line",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0425",
+  "word": "curve",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_curve",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0426",
+  "word": "dot",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_dot",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0427",
+  "word": "cube",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cube",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0428",
+  "word": "sphere",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sphere",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0429",
+  "word": "cone",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cone",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0430",
+  "word": "cylinder",
+  "category": "Colors and shapes",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_cylinder",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0431",
+  "word": "big",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_big",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0432",
+  "word": "small",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_small",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0433",
+  "word": "tall",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tall",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0434",
+  "word": "short",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_short",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0435",
+  "word": "long",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_long",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0436",
+  "word": "wide",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_wide",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0437",
+  "word": "narrow",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_narrow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0438",
+  "word": "heavy",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_heavy",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0439",
+  "word": "lightweight",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_lightweight",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0440",
+  "word": "fast",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_fast",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0441",
+  "word": "slow",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_slow",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0442",
+  "word": "new",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_new",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0443",
+  "word": "old",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_old",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0444",
+  "word": "young",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_young",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0445",
+  "word": "good",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_good",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0446",
+  "word": "bad",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_bad",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0447",
+  "word": "beautiful",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_beautiful",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0448",
+  "word": "ugly",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_ugly",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0449",
+  "word": "dirty",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_dirty",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0450",
+  "word": "full",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_full",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0451",
+  "word": "empty",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_empty",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0452",
+  "word": "hard",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hard",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0453",
+  "word": "soft",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_soft",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0454",
+  "word": "strong",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_strong",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0455",
+  "word": "weak",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_weak",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0456",
+  "word": "rich",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_rich",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0457",
+  "word": "poor",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_poor",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0458",
+  "word": "easy",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_easy",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0459",
+  "word": "difficult",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_difficult",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0460",
+  "word": "same",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_same",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0461",
+  "word": "different",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_different",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0462",
+  "word": "more",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_more",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0463",
+  "word": "less",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_less",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0464",
+  "word": "many",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_many",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0465",
+  "word": "few",
+  "category": "Descriptions",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_few",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0466",
+  "word": "sign language",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sign_language",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0467",
+  "word": "sign",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sign",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0468",
+  "word": "speak",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_speak",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0469",
+  "word": "talk",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_talk",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0470",
+  "word": "say",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_say",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0471",
+  "word": "ask",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_ask",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0472",
+  "word": "tell",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_tell",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0473",
+  "word": "explain",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_explain",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0474",
+  "word": "understand",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_understand",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0475",
+  "word": "know",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_know",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0476",
+  "word": "think",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_think",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0477",
+  "word": "remember",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_remember",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0478",
+  "word": "forget",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_forget",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0479",
+  "word": "agree",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_agree",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0480",
+  "word": "disagree",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_disagree",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0481",
+  "word": "repeat",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_repeat",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0482",
+  "word": "name",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_name",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0483",
+  "word": "word",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_word",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0484",
+  "word": "sentence",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_sentence",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0485",
+  "word": "letter",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_letter",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0486",
+  "word": "message",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_message",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0487",
+  "word": "email",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_email",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0488",
+  "word": "phone",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_phone",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0489",
+  "word": "video call",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_video_call",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0490",
+  "word": "text",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_text",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0491",
+  "word": "internet",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_internet",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0492",
+  "word": "computer",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_computer",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0493",
+  "word": "camera",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_camera",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0494",
+  "word": "photo",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_photo",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0495",
+  "word": "video",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_video",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0496",
+  "word": "interpreter",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_interpreter",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0497",
+  "word": "deaf",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_deaf",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0498",
+  "word": "hard of hearing",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_hard_of_hearing",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0499",
+  "word": "blind",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_blind",
+  "dataset_availability": "Not available"
+ },
+ {
+  "id": "ISL-0500",
+  "word": "what",
+  "category": "Communication",
+  "sign_language": "Indian Sign Language (ISL)",
+  "recognition_label": "isl_what",
+  "dataset_availability": "Not available"
+ }
+]
